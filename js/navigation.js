@@ -46,6 +46,7 @@
     "people/entries/pedra.html",
     "monsters/index.html",
     "monsters/entries/gazelio.html",
+    "monsters/entries/wild-boar.html",
     "monsters/entries/fluffer.html",
     "monsters/entries/owlbear.html",
     "magic/index.html",
@@ -63,6 +64,7 @@
     "races/entries/oni.html",
     "races/entries/halfling.html",
     "races/entries/laclot.html",
+    "races/entries/nemerija.html",
     "professions/index.html",
     "items/index.html",
     "items/equipment/index.html",
@@ -109,7 +111,9 @@
     "novels/episode-08.html",
     "novels/episode-09.html",
     "novels/episode-10.html",
-    "novels/episode-11.html"
+    "novels/episode-11.html",
+    "novels/episode-12.html",
+    "novels/episode-13.html"
   ];
   var languageResizeReady = false;
 
