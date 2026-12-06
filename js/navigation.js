@@ -115,7 +115,8 @@
     "novels/episode-12.html",
     "novels/episode-13.html",
     "novels/episode-14.html",
-    "novels/episode-15.html"
+    "novels/episode-15.html",
+    "novels/episode-16.html"
   ];
   var languageResizeReady = false;
 
