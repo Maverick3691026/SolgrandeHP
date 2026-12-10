@@ -54,6 +54,7 @@
     "magic/entries/elemental-magic.html",
     "religions/index.html",
     "landmarks/index.html",
+    "landmarks/entries/fools-mountains.html",
     "history/index.html",
     "races/index.html",
     "races/entries/human.html",
@@ -118,7 +119,8 @@
     "novels/episode-15.html",
     "novels/episode-16.html",
     "novels/episode-17.html",
-    "novels/episode-18.html"
+    "novels/episode-18.html",
+    "novels/episode-19.html"
   ];
   var languageResizeReady = false;
 
