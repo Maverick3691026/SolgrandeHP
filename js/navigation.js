@@ -80,6 +80,7 @@
     "items/entries/gladius.html",
     "items/entries/longbow.html",
     "items/entries/longsword.html",
+    "items/entries/wagtail.html",
     "items/entries/rapier.html",
     "items/entries/shamshir.html",
     "organizations/index.html",
