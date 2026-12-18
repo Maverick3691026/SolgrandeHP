@@ -202,6 +202,30 @@
   text-shadow: 0 0.1rem 0.8rem rgba(0, 0, 0, 0.92);
 }
 
+.page-hero--diseases {
+  min-height: clamp(25rem, 52vw, 42rem);
+  display: grid;
+  align-items: end;
+  background:
+    linear-gradient(90deg, rgba(7, 9, 16, 0.94) 0%, rgba(7, 9, 16, 0.72) 42%, rgba(7, 9, 16, 0.28) 100%),
+    linear-gradient(180deg, rgba(7, 9, 16, 0.12) 0%, rgba(7, 9, 16, 0.78) 100%),
+    url("../assets/images/glossary-eramnova-diseases-01.png") center / cover no-repeat,
+    linear-gradient(135deg, #241b13, #070910);
+}
+
+.page-hero--diseases .page-hero__inner {
+  padding-bottom: clamp(1rem, 3vw, 2.5rem);
+}
+
+.page-hero--diseases h1 {
+  text-shadow: 0 0.2rem 1.4rem rgba(0, 0, 0, 0.95);
+}
+
+.page-hero--diseases p {
+  color: rgba(246, 242, 232, 0.96);
+  text-shadow: 0 0.1rem 0.8rem rgba(0, 0, 0, 0.95);
+}
+
 .page-hero--magic-index {
   min-height: clamp(25rem, 52vw, 42rem);
   display: grid;
@@ -1766,6 +1790,11 @@ body[data-archive-category="people"]:has(.archive-entry) .page-hero h1 {
 
 @media (max-width: 560px) {
   .page-hero--heiramnova {
+    min-height: 18rem;
+    padding-block: 2.5rem;
+  }
+
+  .page-hero--diseases {
     min-height: 18rem;
     padding-block: 2.5rem;
   }

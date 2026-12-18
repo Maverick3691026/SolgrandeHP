@@ -98,6 +98,7 @@
     "glossary/entries/length-units.html",
     "glossary/entries/speed-notation.html",
     "glossary/entries/solgrande-fruits-01.html",
+    "glossary/entries/eramnova-diseases-01.html",
     "glossary/entries/hero-klaus.html",
     "glossary/entries/hero-klaus-upper.html",
     "glossary/entries/hero-klaus-torrent.html",
