@@ -22,6 +22,9 @@
   function translateValue(value) {
     var translations = {
       "ベルモーシア公国": "Principality of Bermouthia",
+      "シネスタディア王国": "Kingdom of Sinestadia",
+      "フーレイ": "Fulais",
+      "魔法使い": "Mage",
       "ベルモーシア公国 / 自警団": "Principality of Bermouthia / Finridge village watch",
       "タレンフォール要塞公国": "Fortress Duchy of Tarrenfall",
       "クローネ家 / リオンコート家": "Krone family / Lioncourt family",

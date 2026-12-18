@@ -328,6 +328,24 @@
       appearanceOrder: 24,
       image: "../assets/people/portrait-ritt-harland.png",
       detailUrl: "entries/ritt-harland.html"
+    },
+    {
+      id: "elena-krone",
+      name: "エレナ・クローネ",
+      englishName: "Elena Krone",
+      gender: "女性",
+      race: "人族",
+      origin: "シネスタディア王国",
+      residence: "フーレイ",
+      nation: "シネスタディア王国",
+      affiliation: "",
+      occupation: "魔法使い",
+      attribute: "",
+      epithet: "The Witch's Crown",
+      specialty: "利き酒",
+      appearanceOrder: 25,
+      image: "../assets/people/portrait-elena-krone.png",
+      detailUrl: "entries/elena-krone.html"
     }
   ];
 })();
