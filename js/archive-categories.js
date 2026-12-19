@@ -185,7 +185,7 @@
         ["犯罪紋", "犯罪歴を示すため、一定以上の罪を犯した者に刻まれる紋。"],
         ["奴隷紋", "奴隷契約に関わる魔法の紋。"],
         ["エラムノーバの果物①", "エラムノーバの大地に実る数多の果実。その中から14種類を取り上げ、効能や用途、風味を紹介。", "entries/solgrande-fruits-01.html"],
-        ["エラムノーバの病①", "エラムノーバで知られる六つの病と、その症状、治療法、歴史。", "entries/eramnova-diseases-01.html"],
+        ["エラムノーバの病①", "エラムノーバで知られる病と、その症状、治療法、歴史。", "entries/eramnova-diseases-01.html"],
         ["英雄クラウス物語 小説版", "ブレノリア大陸に伝わる英雄クラウスの物語。", "entries/hero-klaus.html"],
         ["英雄クラウス物語 絵本版", "英雄クラウスの生涯を32枚の絵でたどる絵本。", "entries/hero-klaus-picture-book.html"]
       ]
@@ -324,7 +324,7 @@
         ["Criminal Mark", "A mark placed on those convicted of crimes above a defined level of severity."],
         ["Slave Mark", "A magical mark associated with a slave contract."],
         ["Fruits of Heiramnova I", "Countless fruits grow across the lands of Heiramnova. This entry highlights fourteen of them, introducing their effects, uses, and flavors.", "entries/solgrande-fruits-01.html"],
-        ["Diseases of Eramnova I", "Six diseases known in Eramnova, including their symptoms, treatments, and histories.", "entries/eramnova-diseases-01.html"],
+        ["Diseases of Eramnova I", "Diseases known in Eramnova, including their symptoms, treatments, and histories.", "entries/eramnova-diseases-01.html"],
         ["The Tale of Hero Klaus — Novel Edition", "The novel edition of the tale handed down across Brenoria.", "entries/hero-klaus.html"],
         ["The Tale of Hero Klaus — Picture Book", "A 32-page illustrated journey through the life of Hero Klaus.", "entries/hero-klaus-picture-book.html"]
       ]
