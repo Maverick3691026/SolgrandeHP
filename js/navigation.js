@@ -130,7 +130,8 @@
     "novels/episode-22.html",
     "novels/episode-23.html",
     "novels/episode-24.html",
-    "novels/episode-25.html"
+    "novels/episode-25.html",
+    "novels/episode-26.html"
   ];
   var languageResizeReady = false;
 
