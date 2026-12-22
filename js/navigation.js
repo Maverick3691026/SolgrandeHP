@@ -46,6 +46,7 @@
     "people/entries/elena-krone.html",
     "people/entries/pedra.html",
     "monsters/index.html",
+    "monsters/entries/goblins.html",
     "monsters/entries/gazelio.html",
     "monsters/entries/wild-boar.html",
     "monsters/entries/fluffer.html",
